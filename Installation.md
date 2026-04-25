@@ -15,7 +15,7 @@ Welcome to the Stache Caddie ecosystem! Running Stache Caddie requires two parts
 7. Launch the application. It will automatically place a small icon in your Windows Taskbar tray (bottom right).
 
 > [!CAUTION]
-> If Stache Caddie is not run as Administrator, Windows will block it from injecting keystrokes into GSPro and your trackpad/buttons will not work.
+> In the case Windows blocks Stache Caddie from injecting keystrokes or trackpad signals into GSPro, try running the Windows connector as Administrator.
 
 > [!NOTE]
 > By default, Stache Caddie runs in **Zero-Config Mode**. Any device on your local Wi-Fi network running the mobile app can connect instantly without passwords.

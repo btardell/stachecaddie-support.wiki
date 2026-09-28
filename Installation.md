@@ -92,7 +92,7 @@ To prevent unauthorized devices on your network from controlling your simulator:
 
 ---
 
-### 4. Common Checklist
+#### 4. Common Checklist
 * **Same Wi-Fi Network:** Ensure your phone/tablet is connected to the same home Wi-Fi network as your PC (not a separate "Guest" network, which isolates devices from talking to each other).
 * **Windows Firewall:** When you first launched the Stache Caddie Connector, Windows Firewall may have prompted you to allow network access. Ensure **Private networks** is checked.
 * **Connector Running:** Make sure the Stache Caddie Connector icon is visible in your Windows system tray.

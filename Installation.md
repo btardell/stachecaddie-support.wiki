@@ -58,7 +58,7 @@ The Stache Caddie mobile app is officially available on both iOS and Android. Do
 
 Stache Caddie uses automatic UDP discovery to connect your mobile device to your PC instantly. If the app cannot find your PC automatically (common on mesh Wi-Fi, dual-band routers, or strict firewall networks), follow these quick steps:
 
-### 1. Find Your Host PC IP Address
+#### 1. Find Your Host PC IP Address
 
 The Stache Caddie Windows Connector displays your PC's local IP address directly in the Windows system tray:
 
@@ -71,7 +71,7 @@ The Stache Caddie Windows Connector displays your PC's local IP address directly
 
 ---
 
-### 2. Connect Manually from the Mobile App
+#### 2. Connect Manually from the Mobile App
 
 1. On your phone or tablet, open **Stache Caddie**.
 2. If automatic discovery times out, the app will automatically open the **"Let's Connect Manually!"** screen.
@@ -82,7 +82,7 @@ The Stache Caddie Windows Connector displays your PC's local IP address directly
 
 ---
 
-### 3. Pairing Security PIN (First-Time Connection)
+#### 3. Pairing Security PIN (First-Time Connection)
 
 To prevent unauthorized devices on your network from controlling your simulator:
 * When a new mobile device connects for the very first time, a Windows desktop notification balloon will appear in the bottom-right corner:

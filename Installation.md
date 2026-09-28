@@ -11,18 +11,19 @@ Welcome to the Stache Caddie ecosystem! Running Stache Caddie requires two parts
 3. Extract the `.zip` file on your Windows desktop.
 4. Run the extracted `StacheCaddie_Installer.exe` and follow the setup wizard.
 5. Once installed, locate the **Stache Caddie** shortcut on your Desktop.
-6. Right-click the shortcut -> **Properties** -> **Compatibility** tab -> Check **Run this program as an administrator** -> Click OK.
-7. Launch the application. It will automatically place a small icon in your Windows Taskbar tray (bottom right).
+6. Launch the application. It will automatically place a small icon in your Windows Taskbar tray (bottom right).
 
 > [!CAUTION]
 > In the case Windows blocks Stache Caddie from injecting keystrokes or trackpad signals into GSPro, try running the Windows connector as Administrator.
+
+Right-click the shortcut -> **Properties** -> **Compatibility** tab -> Check **Run this program as an administrator** -> Click OK.
 
 > [!NOTE]
 > By default, Stache Caddie runs in **Zero-Config Mode**. Any device on your local Wi-Fi network running the mobile app can connect instantly without passwords.
 
 ---
 
-## 2. Advanced Security: Required PIN Mode
+## 2. Optional Advanced Security: Required PIN Mode
 
 If you are running a commercial venue or playing on a shared public network (like a campus or apartment network), you should enforce strict pairing using `--require-pin`. This prevents unauthorized phones from hijacking your GSPro cursor.
 

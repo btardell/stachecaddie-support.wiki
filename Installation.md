@@ -51,3 +51,48 @@ The Stache Caddie mobile app is officially available on both iOS and Android. Do
 * **iOS & iPad:** Download on the [Apple App Store](https://apps.apple.com) *(Search for **"Stache Caddie"**)*
 * **Android:** Get it on [Google Play](https://play.google.com) *(Search for **"Stache Caddie"**)*
 > **Note:** Once installed, ensure your mobile device is connected to the same Wi-Fi network as your Windows GSPro simulation PC. The app will automatically discover and link with your running Stache Caddie Connector.
+
+---
+
+## 4. Troubleshooting & Connection Guide
+
+Stache Caddie uses automatic UDP discovery to connect your mobile device to your PC instantly. If the app cannot find your PC automatically (common on mesh Wi-Fi, dual-band routers, or strict firewall networks), follow these quick steps:
+
+### 1. Find Your Host PC IP Address
+
+The Stache Caddie Windows Connector displays your PC's local IP address directly in the Windows system tray:
+
+1. Look at your **Windows Taskbar** in the bottom-right corner (next to the clock).
+2. Click the small **`^` (Show hidden icons)** arrow if the icon is tucked away.
+3. Locate the **Stache Caddie icon** (green mustache icon).
+4. **Right-click the icon** to open the context menu:
+   * The top line will display: **`Host IP: 192.168.x.x`**
+   * (It also displays your running **`App Version`** and a link to **`View Debug Logs`**).
+
+---
+
+### 2. Connect Manually from the Mobile App
+
+1. On your phone or tablet, open **Stache Caddie**.
+2. If automatic discovery times out, the app will automatically open the **"Let's Connect Manually!"** screen.
+   *(You can also navigate to the **Admin** tab &rarr; scroll to **Connection Details** &rarr; tap **Reconnect**).*
+3. Type the **Host IP** numbers found in Step 1 into the input field (e.g., `192.168.1.75`).
+4. Tap **Connect**.
+5. Once connected successfully, the app will remember your IP for future launches!
+
+---
+
+### 3. Pairing Security PIN (First-Time Connection)
+
+To prevent unauthorized devices on your network from controlling your simulator:
+* When a new mobile device connects for the very first time, a Windows desktop notification balloon will appear in the bottom-right corner:
+  > **Stache Caddie Pairing**  
+  > *"Type PIN 'XXXX' into your Stache Caddie mobile app to verify this device locally."*
+* Enter the 4-digit PIN displayed on your PC screen into your mobile app to authenticate. This only needs to be completed once per device.
+
+---
+
+### 4. Common Checklist
+* **Same Wi-Fi Network:** Ensure your phone/tablet is connected to the same home Wi-Fi network as your PC (not a separate "Guest" network, which isolates devices from talking to each other).
+* **Windows Firewall:** When you first launched the Stache Caddie Connector, Windows Firewall may have prompted you to allow network access. Ensure **Private networks** is checked.
+* **Connector Running:** Make sure the Stache Caddie Connector icon is visible in your Windows system tray.

@@ -82,7 +82,24 @@ The Stache Caddie Windows Connector displays your PC's local IP address directly
 
 ---
 
-#### 3. Pairing Security PIN (First-Time Connection)
+#### 3. In-App Network Diagnostics (Admin Tab)
+
+If you're unsure whether your phone and PC are even on the same subnet (e.g., dual-band 2.4GHz vs. 5GHz routers, mesh nodes, or guest networks):
+
+1. On your mobile device, open **Stache Caddie** &rarr; tap the **Admin** tab.
+2. Scroll down to **Connection Details &rarr; Network Details**.
+3. Tap **"Scan Local Subnet Protocol"**:
+   *(iOS/Android will prompt for local network/location permission required to read Wi-Fi routing tables).*
+4. The app will inspect your active Wi-Fi connection and output:
+   * **`DEVICE IP`**: Your mobile device's local network IP.
+   * **`SUBNET MASK`**: Your subnet (typically `255.255.255.0`).
+   * **`GATEWAY IP`**: Your router's base address.
+
+> 💡 **Troubleshooting Tip:** Compare your mobile `DEVICE IP` with your PC's `Host IP` (from the Windows system tray). The first three sets of numbers should match (e.g., both should be `192.168.1.xxx`). If your Gateway or IP ranges don't match, your phone and PC are on separate networks or a guest Wi-Fi.
+
+---
+
+#### 4. Pairing Security PIN (First-Time Connection)
 
 To prevent unauthorized devices on your network from controlling your simulator:
 * When a new mobile device connects for the very first time, a Windows desktop notification balloon will appear in the bottom-right corner:
@@ -92,7 +109,7 @@ To prevent unauthorized devices on your network from controlling your simulator:
 
 ---
 
-#### 4. Common Checklist
+#### 5. Common Checklist
 * **Same Wi-Fi Network:** Ensure your phone/tablet is connected to the same home Wi-Fi network as your PC (not a separate "Guest" network, which isolates devices from talking to each other).
 * **Windows Firewall:** When you first launched the Stache Caddie Connector, Windows Firewall may have prompted you to allow network access. Ensure **Private networks** is checked.
 * **Connector Running:** Make sure the Stache Caddie Connector icon is visible in your Windows system tray.

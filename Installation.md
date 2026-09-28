@@ -48,6 +48,6 @@ When `--require-pin` is active, the system acts like a Smart TV:
 
 ## 3. Getting the Mobile Client
 The Stache Caddie mobile app is officially available on both iOS and Android. Download it directly from your device's app store:
-* **iOS & iPadOS:** Download on the [Apple App Store](https://apps.apple.com) *(Search for **"Stache Caddie"**)*
+* **iOS & iPad:** Download on the [Apple App Store](https://apps.apple.com) *(Search for **"Stache Caddie"**)*
 * **Android:** Get it on [Google Play](https://play.google.com) *(Search for **"Stache Caddie"**)*
 > **Note:** Once installed, ensure your mobile device is connected to the same Wi-Fi network as your Windows GSPro simulation PC. The app will automatically discover and link with your running Stache Caddie Connector.
